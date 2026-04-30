@@ -1,0 +1,97 @@
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: rgb(15, 23, 42);
+  background: rgb(241, 245, 249);
+}
+
+body {
+  margin: 0;
+}
+
+button {
+  border: 1px solid rgba(99, 102, 241, 0.35);
+  border-radius: 999px;
+  background: rgb(99, 102, 241);
+  color: white;
+  cursor: pointer;
+  font-weight: 800;
+  padding: 0.7rem 1rem;
+}
+
+.demo-shell {
+  --timeline-viz-accent: rgb(99, 102, 241);
+  --timeline-viz-border-color: rgba(148, 163, 184, 0.35);
+  --timeline-viz-muted-text: rgba(71, 85, 105, 0.9);
+  --timeline-viz-surface-muted: rgba(255, 255, 255, 0.78);
+  --timeline-viz-text: rgb(15, 23, 42);
+  display: grid;
+  gap: 1.4rem;
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+.demo-shell[data-theme="dark"] {
+  --timeline-viz-border-color: rgba(148, 163, 184, 0.25);
+  --timeline-viz-muted-text: rgba(203, 213, 225, 0.78);
+  --timeline-viz-surface-muted: rgba(15, 23, 42, 0.82);
+  --timeline-viz-text: rgb(248, 250, 252);
+  color: rgb(248, 250, 252);
+  background: radial-gradient(circle at top left, rgba(99, 102, 241, 0.24), transparent 36rem), rgb(2, 6, 23);
+}
+
+.demo-hero,
+.demo-panel {
+  border: 1px solid var(--timeline-viz-border-color);
+  border-radius: 1.35rem;
+  background: var(--timeline-viz-surface-muted);
+  box-shadow: 0 24px 80px rgba(15, 23, 42, 0.08);
+  padding: 1.25rem;
+}
+
+.demo-hero,
+.demo-panel-header,
+.demo-actions {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.demo-actions {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.demo-eyebrow {
+  margin: 0 0 0.35rem;
+  color: var(--timeline-viz-muted-text);
+  font-size: 0.78rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.demo-hero h1,
+.demo-panel h2,
+.demo-panel p {
+  margin-top: 0;
+}
+
+.demo-selected {
+  border: 1px solid var(--timeline-viz-border-color);
+  border-radius: 999px;
+  color: var(--timeline-viz-muted-text);
+  font-weight: 800;
+  padding: 0.35rem 0.75rem;
+}
+
+@media (max-width: 720px) {
+  .demo-shell {
+    padding: 1rem;
+  }
+
+  .demo-hero,
+  .demo-panel-header {
+    display: grid;
+  }
+}

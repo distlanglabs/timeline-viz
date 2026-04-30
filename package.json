@@ -1,0 +1,68 @@
+{
+  "name": "@distlang/timeline-viz",
+  "version": "0.1.0",
+  "description": "Reusable React and Chart.js timeline visualizations.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./styles.css": "./src/styles.css"
+  },
+  "files": [
+    "dist",
+    "src/styles.css",
+    "README.md"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "build:types": "tsc -p tsconfig.build.json",
+    "build:js": "vite build --config vite.lib.config.ts",
+    "build": "npm run typecheck && npm run build:js && npm run build:types",
+    "preview": "vite preview",
+    "pack:check": "npm pack --dry-run",
+    "release": "npm run build && npm run pack:check",
+    "publish:public": "npm publish --access public"
+  },
+  "keywords": [
+    "chartjs",
+    "timeline",
+    "waterfall",
+    "react",
+    "visualization"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/distlanglabs/timeline-viz.git"
+  },
+  "homepage": "https://github.com/distlanglabs/timeline-viz#readme",
+  "bugs": {
+    "url": "https://github.com/distlanglabs/timeline-viz/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "license": "MIT",
+  "peerDependencies": {
+    "chart.js": "^4.5.0",
+    "react": "^18.0.0 || ^19.0.0",
+    "react-chartjs-2": "^5.0.0",
+    "react-dom": "^18.0.0 || ^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.1",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.3",
+    "chart.js": "^4.5.1",
+    "react": "^18.3.1",
+    "react-chartjs-2": "^5.3.1",
+    "react-dom": "^18.3.1",
+    "typescript": "~5.6.2",
+    "vite": "^5.4.10"
+  }
+}
