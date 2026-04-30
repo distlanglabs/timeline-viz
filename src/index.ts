@@ -16,6 +16,6 @@ export type { TimelineLegendProps } from "./components/TimelineLegend";
 export type { TimeBreakdownProps } from "./components/TimeBreakdown";
 export type { LongestTasksProps } from "./components/LongestTasks";
 export type { CategoryDuration, ConcurrencySummary } from "./timeline/analysis";
-export type { TimelineTheme, TimelineChartOptionsConfig, TimelineChartPoint } from "./timeline/chartjs";
+export type { ResolvedTimelineVizTheme, TimelineCategoryColor, TimelineTheme, TimelineVizTheme, TimelineVizThemeColors, TimelineVizThemeConfig, TimelineChartOptionsConfig, TimelineChartPoint } from "./timeline/chartjs";
 export type { CausalTimelinePluginOptions, TimelineEdge } from "./timeline/causalTimelinePlugin";
 export type { TimelineBar, TimelineInputBar, TimelineModel, TimelineRow, TimelineRowInput, TimelineTooltipField, TimelineVizData } from "./timeline/model";

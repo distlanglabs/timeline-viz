@@ -1,5 +1,5 @@
 import { useMemo } from "react";
-import { TimelineTheme } from "../timeline/chartjs";
+import { TimelineVizTheme } from "../timeline/chartjs";
 import { TimelineEdge } from "../timeline/causalTimelinePlugin";
 import { buildTimelineModel } from "../timeline/layout";
 import { TimelineModel, TimelineVizData } from "../timeline/model";
@@ -22,7 +22,7 @@ export interface TimelineVizProps {
   view?: TimelineVizView;
   edges?: TimelineEdge[];
   selectedId?: string | null;
-  theme?: TimelineTheme;
+  theme?: TimelineVizTheme;
   absoluteStartMs?: number;
   minHeight?: number;
   minWidth?: number;

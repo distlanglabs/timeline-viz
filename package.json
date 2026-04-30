@@ -1,17 +1,23 @@
 {
   "name": "@distlang/timeline-viz",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Reusable React and Chart.js timeline visualizations.",
   "type": "module",
   "main": "./dist/index.js",
+  "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
+  "style": "./src/styles.css",
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js"
     },
-    "./styles.css": "./src/styles.css"
+    "./styles.css": "./src/styles.css",
+    "./package.json": "./package.json"
   },
+  "sideEffects": [
+    "./src/styles.css"
+  ],
   "files": [
     "dist",
     "src/styles.css",
@@ -26,6 +32,7 @@
     "preview": "vite preview",
     "pack:check": "npm pack --dry-run",
     "release": "npm run build && npm run pack:check",
+    "prepublishOnly": "npm run release",
     "publish:public": "npm publish --access public"
   },
   "keywords": [
@@ -45,6 +52,9 @@
   },
   "publishConfig": {
     "access": "public"
+  },
+  "engines": {
+    "node": ">=20"
   },
   "license": "MIT",
   "peerDependencies": {
